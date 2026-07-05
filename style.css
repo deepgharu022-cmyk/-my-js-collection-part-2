@@ -1,0 +1,12 @@
+/* body{
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(90deg,rgb(235, 14, 98),rgb(85, 109, 216),rgb(40, 235, 160));
+    background-size: 600% 600%;
+    animation: gradientmove 12s ease infinite;
+}
+@keyframes gradientmove{
+    0%{background-position: 0% 50%;}
+    50%{background-position: 100% 50%;}
+    100%{background-position: 0% 50%;}
+} */
